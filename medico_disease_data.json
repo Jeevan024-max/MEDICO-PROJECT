@@ -1,0 +1,869 @@
+[
+  {
+    "disease": "Common Cold",
+    "symptoms": [
+      "runny_nose",
+      "sneezing",
+      "sore_throat",
+      "cough",
+      "mild_fever",
+      "congestion",
+      "fatigue",
+      "headache"
+    ],
+    "info": {
+      "description": "A viral infection of the upper respiratory tract, primarily affecting the nose and throat.",
+      "severity": "Mild",
+      "treatment": "Rest, fluids, over-the-counter cold medications",
+      "when_to_see_doctor": "If symptoms persist beyond 10 days or worsen"
+    }
+  },
+  {
+    "disease": "Influenza (Flu)",
+    "symptoms": [
+      "high_fever",
+      "body_aches",
+      "fatigue",
+      "headache",
+      "cough",
+      "sore_throat",
+      "chills",
+      "sweating"
+    ],
+    "info": {
+      "description": "A contagious respiratory illness caused by influenza viruses.",
+      "severity": "Moderate to Severe",
+      "treatment": "Rest, fluids, antiviral medications if prescribed",
+      "when_to_see_doctor": "If high fever persists or difficulty breathing occurs"
+    }
+  },
+  {
+    "disease": "COVID-19",
+    "symptoms": [
+      "fever",
+      "dry_cough",
+      "fatigue",
+      "loss_of_taste",
+      "loss_of_smell",
+      "shortness_of_breath",
+      "body_aches",
+      "sore_throat"
+    ],
+    "info": {
+      "description": "An infectious disease caused by the SARS-CoV-2 virus.",
+      "severity": "Moderate to Severe",
+      "treatment": "Isolate, rest, monitor symptoms, seek medical care if severe",
+      "when_to_see_doctor": "If experiencing difficulty breathing or persistent chest pain"
+    }
+  },
+  {
+    "disease": "Allergies",
+    "symptoms": [
+      "sneezing",
+      "runny_nose",
+      "itchy_eyes",
+      "congestion",
+      "watery_eyes",
+      "itching",
+      "skin_rash"
+    ],
+    "info": {
+      "description": "An immune system response to a foreign substance that's not typically harmful.",
+      "severity": "Mild to Moderate",
+      "treatment": "Antihistamines, avoid allergens, nasal sprays",
+      "when_to_see_doctor": "If symptoms interfere with daily life or don't respond to treatment"
+    }
+  },
+  {
+    "disease": "Asthma",
+    "symptoms": [
+      "wheezing",
+      "shortness_of_breath",
+      "chest_tightness",
+      "cough",
+      "difficulty_breathing"
+    ],
+    "info": {
+      "description": "A chronic condition affecting airways, causing breathing difficulties.",
+      "severity": "Moderate to Severe",
+      "treatment": "Inhalers, avoid triggers, follow asthma action plan",
+      "when_to_see_doctor": "Regular monitoring required, immediate care for severe attacks"
+    }
+  },
+  {
+    "disease": "Pneumonia",
+    "symptoms": [
+      "high_fever",
+      "cough_with_phlegm",
+      "chest_pain",
+      "shortness_of_breath",
+      "fatigue",
+      "sweating",
+      "chills"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Bronchitis",
+    "symptoms": [
+      "persistent_cough",
+      "phlegm",
+      "fatigue",
+      "chest_discomfort",
+      "mild_fever",
+      "shortness_of_breath"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Strep Throat",
+    "symptoms": [
+      "severe_sore_throat",
+      "difficulty_swallowing",
+      "fever",
+      "swollen_lymph_nodes",
+      "red_tonsils",
+      "headache"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Sinusitis",
+    "symptoms": [
+      "facial_pain",
+      "nasal_congestion",
+      "thick_nasal_discharge",
+      "reduced_sense_of_smell",
+      "headache",
+      "cough"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Migraine",
+    "symptoms": [
+      "severe_headache",
+      "nausea",
+      "vomiting",
+      "sensitivity_to_light",
+      "sensitivity_to_sound",
+      "visual_disturbances"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Tension Headache",
+    "symptoms": [
+      "dull_headache",
+      "pressure_around_head",
+      "neck_pain",
+      "shoulder_pain",
+      "fatigue"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Gastroenteritis",
+    "symptoms": [
+      "diarrhea",
+      "nausea",
+      "vomiting",
+      "abdominal_cramps",
+      "fever",
+      "loss_of_appetite",
+      "dehydration"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Food Poisoning",
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "abdominal_pain",
+      "fever",
+      "weakness"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Acid Reflux (GERD)",
+    "symptoms": [
+      "heartburn",
+      "chest_pain",
+      "difficulty_swallowing",
+      "regurgitation",
+      "sour_taste",
+      "chronic_cough"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Urinary Tract Infection",
+    "symptoms": [
+      "burning_urination",
+      "frequent_urination",
+      "cloudy_urine",
+      "pelvic_pain",
+      "fever",
+      "strong_urine_odor"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Diabetes Type 2",
+    "symptoms": [
+      "increased_thirst",
+      "frequent_urination",
+      "increased_hunger",
+      "fatigue",
+      "blurred_vision",
+      "slow_healing_wounds"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Hypertension",
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "chest_pain",
+      "shortness_of_breath",
+      "nosebleeds",
+      "fatigue"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Anemia",
+    "symptoms": [
+      "fatigue",
+      "weakness",
+      "pale_skin",
+      "shortness_of_breath",
+      "dizziness",
+      "cold_hands_and_feet",
+      "irregular_heartbeat"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Arthritis",
+    "symptoms": [
+      "joint_pain",
+      "stiffness",
+      "swelling",
+      "reduced_range_of_motion",
+      "redness",
+      "warmth_around_joints"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Anxiety Disorder",
+    "symptoms": [
+      "excessive_worry",
+      "restlessness",
+      "fatigue",
+      "difficulty_concentrating",
+      "irritability",
+      "muscle_tension",
+      "sleep_disturbance"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Depression",
+    "symptoms": [
+      "persistent_sadness",
+      "loss_of_interest",
+      "fatigue",
+      "sleep_changes",
+      "appetite_changes",
+      "difficulty_concentrating",
+      "feelings_of_worthlessness"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": [
+      "itchy_skin",
+      "red_patches",
+      "dry_skin",
+      "cracked_skin",
+      "swelling",
+      "skin_rash"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Psoriasis",
+    "symptoms": [
+      "red_patches",
+      "silvery_scales",
+      "dry_cracked_skin",
+      "itching",
+      "burning",
+      "thickened_nails"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Acne",
+    "symptoms": [
+      "pimples",
+      "blackheads",
+      "whiteheads",
+      "oily_skin",
+      "scarring",
+      "redness"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Chickenpox",
+    "symptoms": [
+      "itchy_rash",
+      "fluid_filled_blisters",
+      "fever",
+      "fatigue",
+      "loss_of_appetite",
+      "headache"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Measles",
+    "symptoms": [
+      "high_fever",
+      "cough",
+      "runny_nose",
+      "red_eyes",
+      "white_spots_in_mouth",
+      "red_rash"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Mumps",
+    "symptoms": [
+      "swollen_salivary_glands",
+      "fever",
+      "headache",
+      "muscle_aches",
+      "fatigue",
+      "loss_of_appetite",
+      "jaw_pain"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Dengue Fever",
+    "symptoms": [
+      "high_fever",
+      "severe_headache",
+      "eye_pain",
+      "joint_pain",
+      "muscle_pain",
+      "skin_rash",
+      "nausea"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Malaria",
+    "symptoms": [
+      "high_fever",
+      "chills",
+      "sweating",
+      "headache",
+      "nausea",
+      "vomiting",
+      "muscle_pain",
+      "fatigue"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Typhoid",
+    "symptoms": [
+      "prolonged_fever",
+      "weakness",
+      "abdominal_pain",
+      "headache",
+      "loss_of_appetite",
+      "constipation",
+      "rash"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Tuberculosis",
+    "symptoms": [
+      "persistent_cough",
+      "coughing_blood",
+      "chest_pain",
+      "weight_loss",
+      "night_sweats",
+      "fever",
+      "fatigue"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Hepatitis",
+    "symptoms": [
+      "jaundice",
+      "fatigue",
+      "abdominal_pain",
+      "loss_of_appetite",
+      "nausea",
+      "dark_urine",
+      "pale_stool"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Appendicitis",
+    "symptoms": [
+      "sudden_abdominal_pain",
+      "pain_near_navel",
+      "loss_of_appetite",
+      "nausea",
+      "vomiting",
+      "fever",
+      "abdominal_swelling"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Kidney Stones",
+    "symptoms": [
+      "severe_pain_in_side",
+      "pain_below_ribs",
+      "painful_urination",
+      "pink_red_urine",
+      "nausea",
+      "vomiting",
+      "frequent_urination"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Conjunctivitis",
+    "symptoms": [
+      "red_eyes",
+      "itchy_eyes",
+      "watery_eyes",
+      "discharge",
+      "swollen_eyelids",
+      "sensitivity_to_light"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Ear Infection",
+    "symptoms": [
+      "ear_pain",
+      "fluid_drainage",
+      "hearing_difficulty",
+      "fever",
+      "irritability",
+      "loss_of_balance"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Tonsillitis",
+    "symptoms": [
+      "sore_throat",
+      "swollen_tonsils",
+      "difficulty_swallowing",
+      "fever",
+      "bad_breath",
+      "swollen_lymph_nodes"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Vertigo",
+    "symptoms": [
+      "spinning_sensation",
+      "dizziness",
+      "nausea",
+      "vomiting",
+      "balance_problems",
+      "headache"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Hypothyroidism",
+    "symptoms": [
+      "fatigue",
+      "weight_gain",
+      "cold_sensitivity",
+      "dry_skin",
+      "hair_loss",
+      "constipation",
+      "depression"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Hyperthyroidism",
+    "symptoms": [
+      "weight_loss",
+      "rapid_heartbeat",
+      "increased_appetite",
+      "nervousness",
+      "sweating",
+      "tremors",
+      "sleep_problems"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Iron Deficiency",
+    "symptoms": [
+      "fatigue",
+      "weakness",
+      "pale_skin",
+      "shortness_of_breath",
+      "dizziness",
+      "brittle_nails",
+      "cold_hands_and_feet"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Vitamin D Deficiency",
+    "symptoms": [
+      "fatigue",
+      "bone_pain",
+      "muscle_weakness",
+      "mood_changes",
+      "frequent_infections"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Osteoporosis",
+    "symptoms": [
+      "back_pain",
+      "loss_of_height",
+      "stooped_posture",
+      "bone_fractures",
+      "weak_bones"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Carpal Tunnel Syndrome",
+    "symptoms": [
+      "numbness_in_hand",
+      "tingling_in_fingers",
+      "weakness_in_hand",
+      "pain_in_wrist",
+      "difficulty_gripping"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Celiac Disease",
+    "symptoms": [
+      "diarrhea",
+      "abdominal_pain",
+      "bloating",
+      "gas",
+      "fatigue",
+      "weight_loss",
+      "anemia"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Lactose Intolerance",
+    "symptoms": [
+      "bloating",
+      "gas",
+      "diarrhea",
+      "abdominal_cramps",
+      "nausea",
+      "stomach_rumbling"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Irritable Bowel Syndrome",
+    "symptoms": [
+      "abdominal_pain",
+      "bloating",
+      "gas",
+      "diarrhea",
+      "constipation",
+      "mucus_in_stool"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Constipation",
+    "symptoms": [
+      "infrequent_bowel_movements",
+      "hard_stool",
+      "straining",
+      "abdominal_discomfort",
+      "bloating"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Hemorrhoids",
+    "symptoms": [
+      "rectal_bleeding",
+      "pain_during_bowel_movement",
+      "itching",
+      "swelling_near_anus",
+      "discomfort"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  },
+  {
+    "disease": "Varicose Veins",
+    "symptoms": [
+      "visible_twisted_veins",
+      "leg_pain",
+      "swelling",
+      "heaviness_in_legs",
+      "itching_around_veins"
+    ],
+    "info": {
+      "description": "A medical condition that requires proper diagnosis and treatment.",
+      "severity": "Varies",
+      "treatment": "Consult healthcare provider for appropriate treatment",
+      "when_to_see_doctor": "If symptoms persist or worsen"
+    }
+  }
+]
